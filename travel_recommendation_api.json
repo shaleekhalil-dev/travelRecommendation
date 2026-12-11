@@ -1,0 +1,56 @@
+﻿{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_(AU),_Opera_House_--_2019_--_2896.jpg?width=800",
+          "description": "A vibrant coastal city famous for the Sydney Opera House, Harbour Bridge, and sunny beaches.",
+          "timeZone": "Australia/Sydney"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_-_Sunset_Skyline.jpg?width=800",
+          "description": "A dynamic metropolis blending futuristic skylines, Mount Fuji views, cuisine, and timeless traditions.",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_(6201915169).jpg?width=800",
+      "description": "A UNESCO World Heritage site and the largest religious monument in the world, renowned for its Khmer architecture."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_Front.JPG?width=800",
+      "description": "An iconic white marble landmark celebrated for its symmetrical gardens, intricate carvings, and timeless beauty."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Matira_Beach,_Bora_Bora,_French_Polynesia.jpg?width=800",
+      "description": "An island paradise known for its turquoise lagoon, white sandy shores, and relaxing tropical resorts."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Copacabana_Beach.jpg?width=800",
+      "description": "A famous shoreline in Rio de Janeiro celebrated for its lively promenade, scenic mountain backdrop, and golden sand."
+    }
+  ]
+}

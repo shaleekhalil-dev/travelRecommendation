@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelBloom - Travel Recommendation</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">TravelBloom</div>
+    <ul class="nav-links">
+      <li><a href="./index.html" id="home">Home</a></li>
+      <li><a href="./about.html" id="about">About Us</a></li>
+      <li><a href="./contact.html" id="contact">Contact Us</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search beach, temple, or country...">
+      <button id="btnSearch">Search</button>
+      <button id="btnClear">Clear</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Explore Your Dream Destination</h1>
+      <p>Welcome to TravelBloom, your personalized travel recommendation platform. Discover breathtaking beaches, historic temples, and vibrant countries around the world tailored to your interests.</p>
+      <a href="#resultsSection" class="cta-btn">Explore Recommendations</a>
+    </div>
+  </header>
+
+  <main id="resultsSection" class="container">
+    <h2 id="resultsHeading">Recommended Destinations</h2>
+    <div id="results" class="results-grid">
+      <p class="placeholder-text">Type <strong>beach</strong>, <strong>temple</strong>, or <strong>country</strong> in the search bar above and click Search to view recommendations.</p>
+    </div>
+  </main>
+
+  <script src="./travel_recommendation.js"></script>
+</body>
+</html>
